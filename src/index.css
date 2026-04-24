@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #D05538;
+  --color-brand-hover: #b0462e;
+  --color-dark-1: #120a06;
+  --color-dark-2: #0f0a06;
+  --color-dark-card: #2a1206;
+  --color-offwhite: #FAF6F1;
+
+  --font-sans: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+}
+
+@layer utilities {
+  .clip-path-slant {
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+  }
+}
+
